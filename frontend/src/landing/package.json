@@ -19,7 +19,7 @@
     "@ao/ui": "workspace:*",
     "@mux/mux-player-react": "^3.13.2",
     "@paper-design/shaders-react": "workspace:*",
-    "@sentry/nextjs": "10.46.0",
+    "@sentry/nextjs": "10.78.0",
     "@t3-oss/env-nextjs": "0.13.11",
     "@xterm/xterm": "^6.0.0",
     "clsx": "^2.1.1",
@@ -28,7 +28,7 @@
     "gray-matter": "4.0.3",
     "lucide-react": "0.563.0",
     "motion": "^12.42.2",
-    "next": "16.2.11",
+    "next": "16.5.1",
     "next-mdx-remote": "6.0.0",
     "next-themes": "0.4.6",
     "posthog-js": "1.310.1",
@@ -42,7 +42,7 @@
     "shiki": "^3.23.0",
     "simplex-noise": "^4.0.3",
     "tailwind-merge": "^3.3.1",
-    "zod": "4.3.6"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@ao/typescript": "workspace:*",
